@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Final Year Computer Science and Engineering student at Visvesvaraya Technological University (VTU), <br>passionate about Data Analytics and turning raw data into meaningful insights. <br>I’m currently developing my skills in Python, SQL, Excel, Power BI, and data visualization while working on real-world data analytics projects. <br>I enjoy exploring datasets, identifying patterns, creating dashboards, and solving business problems using data-driven approaches.<br>My goal is to build a career as a Data Analyst and continuously improve my technical and analytical skills through projects, internships, and practical experience.
+I’m a Final Year Computer Science and Engineering student at Visvesvaraya Technological University (VTU), <br>passionate about Data Analytics and turning raw data into meaningful insights. <br>I’m currently developing my skills in Python, SQL, Excel, Power BI, and data visualization while working on real-world data analytics projects.<br>I enjoy exploring datasets, identifying patterns, creating dashboards, and solving business problems using data-driven approaches.<br>My goal is to build a career as a Data Analyst and continuously improve my technical and analytical skills through projects, internships, and practical experience.
 
 
 ## 🌐 Socials:
